@@ -20,6 +20,10 @@ npm run build
 
 O site estático é gerado em `dist/`. Abra `index.html` por meio de um servidor estático para usar o mapa.
 
+## Primeira verificação
+
+Depois de `npm run build`, confira `dist/index.html`, `dist/styles.css`, `dist/app.js` e `dist/docs/`. Sirva o diretório `dist/` por HTTP local e abra o endereço correspondente. Adicione um ponto fictício e recarregue: ele deve desaparecer. Isso verifica o comportamento temporário, não a qualidade de um levantamento. Se as camadas de mapa ou busca não aparecerem, confira a conexão: a base do mapa, a busca e a biblioteca cartográfica usam fontes externas.
+
 ## Publicação
 
 O workflow `.github/workflows/pages.yml` compila com Node.js 24 e publica `dist/` no GitHub Pages a cada envio para `main` ou por execução manual. Nas configurações do repositório, selecione **Settings → Pages → Build and deployment → Source: GitHub Actions**.
